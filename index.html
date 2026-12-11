@@ -39,6 +39,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px m
 .logo small{display:block;font:500 11px Inter,Arial,sans-serif;color:#C9D3E3;letter-spacing:.02em}
 .mark{width:44px;height:44px;flex:none}
 .flogo{width:300px;max-width:100%;height:auto;display:block}
+nav .logo svg{width:44px;height:44px;flex:none}
 .links{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;font-size:14px}
 .links a{text-decoration:none;color:#D7DFEB;padding:8px 0}
 .links a:hover{color:var(--gold)}
@@ -131,11 +132,39 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-bet
 footer b{color:#fff}
 @media(max-width:900px){.hero .wrap,.about,.contact,.head{grid-template-columns:minmax(0,1fr)}.price{grid-template-columns:repeat(2,minmax(0,1fr))}.pf{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}.paper{transform:none;margin-right:18px}}
 @media(max-width:600px){.links{display:none}.ind{grid-template-columns:minmax(0,1fr)}.price,.steps,.row{grid-template-columns:minmax(0,1fr)}.princ div{grid-template-columns:minmax(0,1fr);gap:2px}.cinfo div{grid-template-columns:minmax(0,1fr)}.note{right:0}}
+
+/* hero v2: bolder banner */
+.hero{min-height:calc(100svh - 70px);display:flex;align-items:center;background:radial-gradient(circle at 90% 8%,rgba(255,200,50,.5) 0,rgba(255,170,30,.12) 14%,transparent 26%),radial-gradient(circle at 8% 95%,rgba(0,190,255,.38) 0,transparent 38%),radial-gradient(ellipse 60% 80% at 60% 40%,rgba(80,110,255,.55) 0,transparent 65%),linear-gradient(125deg,#1D4FE0 0%,#1534A8 30%,#0E2470 55%,#081847 80%,#050F30 100%);background-size:140% 140%;background-position:0% 0%}
+@media (prefers-reduced-motion:no-preference){.hero{animation:heroshift 18s ease-in-out infinite alternate}@keyframes heroshift{to{background-position:100% 100%}}}
+.hero>.wrap{width:100%}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1.4px);background-size:22px 22px;-webkit-mask-image:linear-gradient(100deg,transparent 30%,#000 75%);mask-image:linear-gradient(100deg,transparent 30%,#000 75%);pointer-events:none}
+.hero::after{bottom:-215px;opacity:.7}
+.orb{position:absolute;right:-120px;top:50%;width:min(760px,62vw);transform:translateY(-50%);pointer-events:none}
+.hero h1{font-size:clamp(48px,7.2vw,96px);line-height:.98;letter-spacing:-.035em;text-shadow:0 6px 30px rgba(0,0,0,.25)}
+.hl{color:var(--gold);position:relative;white-space:nowrap}
+.hl::after{content:"";position:absolute;left:2%;right:2%;bottom:-.06em;height:.12em;background:var(--gold);border-radius:99px;transform:rotate(-2deg);opacity:.9}
+.tag{box-shadow:0 0 0 6px rgba(242,180,23,.18)}
+.btn.big{min-height:56px;padding:0 28px;font-size:16.5px}
+.cta .btn:not(.ghost){box-shadow:0 10px 30px rgba(242,180,23,.45)}
+.cta .btn:not(.ghost):hover{transform:translateY(-2px);transition:transform .15s}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px;max-width:640px}
+.stats div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-top:3px solid var(--gold);border-radius:8px;padding:14px 16px;backdrop-filter:blur(4px)}
+.stats b{display:block;font:800 clamp(22px,2.2vw,28px)/1.1 Manrope,Arial,sans-serif;color:#fff}
+.stats span{display:block;font-size:12.5px;line-height:1.4;color:#C9D3E3;margin-top:4px}
+.hero .facts{margin-top:20px}
+.hero .sub{margin-top:26px}
+.btn.big span{margin-left:8px}
+.paper{box-shadow:18px 18px 0 var(--gold),0 40px 80px rgba(0,0,0,.45)}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+@media(max-width:900px){.hero{min-height:0}.orb{width:520px;right:-220px;top:220px;opacity:.6}}
+@media(max-width:600px){nav .wrap{flex-wrap:nowrap;gap:10px;padding:10px 16px}nav .btn{margin-left:auto;min-height:38px;padding:0 12px;font-size:13px;white-space:nowrap}.logo{font-size:15px}.logo small{font-size:10px}.stats{grid-template-columns:minmax(0,1fr)}.stats div{display:flex;align-items:baseline;gap:12px}.stats span{margin-top:0}.btn.big{width:100%}}
+@media(max-width:600px){.orb{display:none}}
+@media(max-width:360px){.logo small{display:none}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-<a class="logo" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" xmlns:c2pa="http://c2pa.org/manifest"><defs>
+<a class="logo" href="#top"><svg class="mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="44" height="44" xmlns:c2pa="http://c2pa.org/manifest"><defs>
 <linearGradient id="gq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD45C"/><stop offset="1" stop-color="#C98F00"/></linearGradient>
 <linearGradient id="nq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F4FD1"/><stop offset="1" stop-color="#06132E"/></linearGradient>
 </defs><g transform="translate(0 0) scale(1)">
@@ -148,13 +177,14 @@ footer b{color:#fff}
 <a class="btn" href="#contact">Free growth audit</a>
 </div></nav>
 
-<header class="hero band" id="top"><div class="wrap">
+<header class="hero band" id="top"><svg class="orb" viewBox="0 0 600 600" aria-hidden="true"><g fill="none" stroke="#6C8CFF" stroke-width="1.4" opacity=".35"><circle cx="300" cy="300" r="290"/><ellipse cx="300" cy="300" rx="120" ry="290"/><ellipse cx="300" cy="300" rx="215" ry="290"/><path d="M10 300h580M45 160h510M45 440h510"/></g><path d="M80 420C200 560 430 540 540 330" fill="none" stroke="#F2B417" stroke-width="10" stroke-linecap="round" opacity=".55"/></svg><div class="wrap">
 <div>
 <p class="tag">B2B copywriting for manufacturers and exporters</p>
-<h1>Words That Win Business.</h1>
+<h1>Words That <span class="hl">Win</span> Business.</h1>
 <p class="sub">From factory floor to foreign buyer.</p>
 <p class="lead">GS Global Business Communications writes company profiles, presentations, catalogues, proposals and export sales content for pharmaceutical, chemical, metal, machinery and packaging businesses. We understand what you make, so your buyers understand why it matters.</p>
-<div class="cta"><a class="btn" href="#contact">Request a free B2B growth audit</a><a class="btn ghost" href="#pricing">See packages</a></div>
+<div class="cta"><a class="btn big" href="#contact">Get your free growth audit <span aria-hidden="true">&rarr;</span></a><a class="btn ghost big" href="#pricing">See packages</a></div>
+<div class="stats"><div><b>5</b><span>core industries: pharma, chemical, metal, machinery, packaging</span></div><div><b>&#8377;9,500</b><span>fixed-price packages start here</span></div><div><b>Free</b><span>B2B growth audit of your sales content</span></div></div>
 <div class="facts"><span><b>Based in Mohali, Punjab</b>, working worldwide</span><span><b>Markets:</b> India, GCC, Africa, Europe, Australia</span></div>
 </div>
 <div>
@@ -247,7 +277,7 @@ footer b{color:#fff}
 </div></section>
 
 <footer class="band" style="padding-block:32px"><div class="wrap">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" width="520" height="150" xmlns:c2pa="http://c2pa.org/manifest"><defs>
+<svg class="flogo" role="img" aria-label="GS Global Business Communications" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" width="300" height="87" xmlns:c2pa="http://c2pa.org/manifest"><defs>
 <linearGradient id="gf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD45C"/><stop offset="1" stop-color="#C98F00"/></linearGradient>
 <linearGradient id="nf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F4FD1"/><stop offset="1" stop-color="#06132E"/></linearGradient>
 </defs><g transform="translate(15 15) scale(1)">
