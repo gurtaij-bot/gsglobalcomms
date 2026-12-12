@@ -44,5 +44,5 @@ No music is used. All videos are silent (silent audio track only).
 ## Own material
 
 - img/erp-profitora.jpg, img/erp-school.jpg (school name blurred), img/erp-law.jpg: screenshots of GS Global software, supplied by the owner.
-- favicon.svg and logo: GS Global brand (logo A).
+- favicon.svg and logo: GS Global globe logo (final, Dec 11). Videos re-rendered Dec 11 with the globe logo in the corner badge and end card.
 - Text overlays, end cards and editing: made for GS Global.
